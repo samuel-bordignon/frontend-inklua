@@ -1,0 +1,246 @@
+{
+    "id": "inklua-bottle",
+    "name": "Inklua Bottle",
+    "basePrice": 240,
+    "description": "Garrafa térmica de alta qualidade, feita de aço inoxidável, com capacidade de 350ml, 500ml ou 700ml. Mantém bebidas quentes por até 12 horas e frias por até 24 horas. Perfeita para o dia a dia, academia ou viagens.",
+    "assets": {
+        "preview2d": "inkluabottle.png",
+        "preview3d": "inkluabottle.glb"
+    },
+    "affects": [
+        "corpo",
+        "tampa-baixo",
+        "tampa-tranca"
+    ],
+    "checklist": [
+        "Aço inoxidável",
+        "Até 750ml",
+        "Isolamento térmico"
+    ],
+    "steps": [
+        {
+            "id": 1,
+            "title": "Personalize sua garrafa",
+            "substeps": [
+                {
+                    "id": "color",
+                    "title": "Escolha uma cor",
+                    "type": "color",
+                    "layout": "swatches",
+                    "options": [
+                        {
+                            "value": "roxa",
+                            "label": "Roxa",
+                            "hex": "#8C93ED",
+                            "affects": [
+                                "corpo",
+                                "tampa-baixo",
+                                "tampa-tranca"
+                            ]
+                        },
+                        {
+                            "value": "vermelha",
+                            "label": "Vermelha",
+                            "hex": "#FF6467",
+                            "affects": [
+                                "corpo",
+                                "tampa-baixo",
+                                "tampa-tranca"
+                            ]
+                        },
+                        {
+                            "value": "azul",
+                            "label": "Azul",
+                            "hex": "#51A2FF",
+                            "affects": [
+                                "corpo",
+                                "tampa-baixo",
+                                "tampa-tranca"
+                            ]
+                        },
+                        {
+                            "value": "verde",
+                            "label": "Verde",
+                            "hex": "#05DF72",
+                            "affects": [
+                                "corpo",
+                                "tampa-baixo",
+                                "tampa-tranca"
+                            ]
+                        },
+                        {
+                            "value": "laranja",
+                            "label": "Laranja",
+                            "hex": "#FFB900",
+                            "affects": [
+                                "corpo",
+                                "tampa-baixo",
+                                "tampa-tranca"
+                            ]
+                        },
+                        {
+                            "value": "preta",
+                            "label": "Preta",
+                            "hex": "#2E2E2E",
+                            "affects": [
+                                "corpo",
+                                "tampa-baixo",
+                                "tampa-tranca"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "size",
+                    "title": "Escolha um tamanho",
+                    "type": "select",
+                    "layout": "list",
+                    "options": [
+                        {
+                            "value": "SMALL",
+                            "label": "350ml",
+                            "priceDelta": 0,
+                            "observation": "Ideal para o dia a dia"
+                        },
+                        {
+                            "value": "MEDIUM",
+                            "label": "500ml",
+                            "priceDelta": 0,
+                            "observation": "Tamanho padrão"
+                        },
+                        {
+                            "value": "BIG",
+                            "label": "750ml",
+                            "priceDelta": 0,
+                            "observation": "Para atividades longas"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Impressão",
+            "substeps": [
+                {
+                    "id": "icon",
+                    "title": "Escolha um ícone",
+                    "type": "select",
+                    "layout": "icons",
+                    "options": [
+                        {
+                            "value": "olho",
+                            "label": "Olho",
+                            "category": "Visual",
+                            "lucideId": "eye",
+                            "priceDelta": 0,
+                            "affects": [
+                                "corpo"
+                            ]
+                        },
+                        {
+                            "value": "cadeirante",
+                            "label": "Cadeirante",
+                            "category": "Física",
+                            "lucideId": "accessibility",
+                            "priceDelta": 0,
+                            "affects": [
+                                "corpo"
+                            ]
+                        },
+                        {
+                            "value": "orelha",
+                            "label": "Orelha",
+                            "category": "Auditiva",
+                            "lucideId": "ear",
+                            "priceDelta": 0,
+                            "affects": [
+                                "corpo"
+                            ]
+                        },
+                        {
+                            "value": "fala",
+                            "label": "Fala",
+                            "category": "Comunicativa",
+                            "lucideId": "MessageCircle",
+                            "priceDelta": 0,
+                            "affects": [
+                                "corpo"
+                            ]
+                        },
+                        {
+                            "value": "cerebro",
+                            "label": "Cérebro",
+                            "category": "Cognitiva",
+                            "lucideId": "brain",
+                            "priceDelta": 0,
+                            "affects": [
+                                "corpo"
+                            ]
+                        },
+                        {
+                            "value": "estrela",
+                            "label": "Estrela",
+                            "category": "Geral",
+                            "lucideId": "star",
+                            "priceDelta": 0,
+                            "affects": [
+                                "corpo"
+                            ]
+                        },
+                        {
+                            "value": "diamante",
+                            "label": "Diamante",
+                            "category": "Geral",
+                            "lucideId": "gem",
+                            "priceDelta": 0,
+                            "affects": [
+                                "corpo"
+                            ]
+                        },
+                        {
+                            "value": "musica",
+                            "label": "Música",
+                            "category": "Geral",
+                            "lucideId": "music",
+                            "priceDelta": 0,
+                            "affects": [
+                                "corpo"
+                            ]
+                        },
+                        {
+                            "value": "coracao",
+                            "label": "Coração",
+                            "category": "Geral",
+                            "lucideId": "heart",
+                            "priceDelta": 0,
+                            "affects": [
+                                "corpo"
+                            ]
+                        },
+                       {
+                            "value": "sem-icone",
+                            "label": "Sem ícone",
+                            "category": null,
+                            "lucideId": "ban",
+                            "priceDelta": 0,
+                            "affects": [
+                                "corpo"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Tudo certopara a compra!",
+            "substeps": [
+                {
+                    "id": "review",
+                    "type": "preview"
+                }
+            ]
+        }
+    ]
+}
